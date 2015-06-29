@@ -10,7 +10,7 @@ It will be released globally as a free App Store app.
 
 Version 1.0 is available for beta testing! To participate, let Mike Fikes know your email address in order to have Apple's TestFlight system send you an invitation. (You can DM me on Twitter via `@mfikes`.)
 
-If you find defects, feel free to log issues against this GitHub repo.
+If you find defects, feel free to [log issues](https://github.com/mfikes/replete/issues) against this GitHub repo.
 
  
 
