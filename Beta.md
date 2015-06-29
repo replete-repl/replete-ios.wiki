@@ -8,7 +8,7 @@ Replete is a standalone ClojureScript REPL for iOS.
 
 It will be released globally as a free App Store app. 
 
-Version 1.0 is available for beta testing! To participate, let Mike Fikes know your email address in order to have Apple's TestFlight system send you an invitation. (You can DM me on Twitter via `@mfikes`.)
+Version 1.0 is available for beta testing! To participate, let Mike Fikes know your email address in order to have Apple's TestFlight system send you an invitation. (Feel free to DM Mike on Twitter via `@mfikes` or shoot an email to `mike@fikesfarm.com`.)
 
 If you find defects, feel free to [log issues](https://github.com/mfikes/replete/issues) against this GitHub repo.
 
