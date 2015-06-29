@@ -14,10 +14,10 @@ If you find defects, feel free to [log issues](https://github.com/mfikes/replete
 
 Read this [blog post](http://blog.fikesfarm.com/posts/2015-06-27-replete-a-standalone-ios-cljs-repl.html) for more detail about the project.
 
-Here is an online demo of an alpha:
-
-<a href='https://www.youtube.com/watch?v=GVVugX3qqF8'><img src="http://img.youtube.com/vi/GVVugX3qqF8/0.jpg" style="width: 350px; max-width: 95%; margin:-56px 0px -57px 0px;"/></a>
-
 Here is what the beta looks like:
 
 <img src="https://pbs.twimg.com/media/CIo-uVcUYAA-pds.png" width="400px"/>
+
+Here is an online demo of an alpha:
+
+<a href='https://www.youtube.com/watch?v=GVVugX3qqF8'><img src="http://img.youtube.com/vi/GVVugX3qqF8/0.jpg" style="width: 350px; max-width: 95%; margin:-56px 0px -57px 0px;"/></a>
