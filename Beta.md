@@ -12,6 +12,8 @@ Version 1.0 is available for beta testing! To participate, let Mike Fikes know y
 
 If you find defects, feel free to [log issues](https://github.com/mfikes/replete/issues) against this GitHub repo.
 
+Read this [blog post](http://blog.fikesfarm.com/posts/2015-06-27-replete-a-standalone-ios-cljs-repl.html) for more detail about the project.
+
  
 
 <img src="https://pbs.twimg.com/media/CIo-uVcUYAA-pds.png" width="400px"/>
