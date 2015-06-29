@@ -4,7 +4,7 @@
 
 ###      Replete
 
-Replete is a standalone ClojureScript REPL for iOS.
+Replete is a standalone ClojureScript REPL for iOS. (It makes use of the new bootstrapped ClojureScript capability, thus needing no network access in order to operate—form compilation occurs directly on the device.)
 
 It will be released globally as a free App Store app. 
 
