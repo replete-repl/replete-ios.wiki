@@ -8,7 +8,7 @@ Replete is a standalone ClojureScript REPL for iOS. (It makes use of the new boo
 
 It will be released globally as a free App Store app. 
 
-Version 1.0 is available for beta testing! To participate, you need a device running iOS 8.3. Let me know your email address in order to have Apple's [TestFlight](https://developer.apple.com/testflight/) system send you an invitation. (Feel free to DM me on Twitter via <a href="https://twitter.com/mfikes">@mfikes</a> or shoot me an email to <mike@fikesfarm.com>.) We have plenty of beta slots open (more than 900)!
+Version 1.0 is available for beta testing! To participate, you need a device running iOS 8.3. Let me know your email address in order to have Apple's [TestFlight](https://developer.apple.com/testflight/) system send you an invitation. (Feel free to DM me on Twitter via <a href="https://twitter.com/mfikes">@mfikes</a> or shoot me an email to <mike@fikesfarm.com>.) We have plenty of beta slots open (more than 800)!
 
 Participating in the beta not only helps Replete, but also helps find any bugs in bootstrapped ClojureScript itself, which is _very_ new.
 
